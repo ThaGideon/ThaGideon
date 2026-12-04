@@ -1,4 +1,11 @@
-## Hi there 👋
+ 👋### Hi, I'm Gideon Ige
+
+Senior Software Engineer based in **Ottawa, Ontario, Canada** building full-stack SaaS applications, high-throughput distributed systems, and applied AI workflows.
+
+- **Languages:** Python, TypeScript, JavaScript, Go, Rust, C++, Java, SQL, GraphQL
+- **AI & ML Systems:** Agentic AI workflows, RAG pipelines, MCP servers, RLHF & code-generation evaluation, PyTorch, TensorFlow
+- **Systems & Full Stack:** React, Next.js, Node.js, FastAPI, PostgreSQL, Redis, Elasticsearch, Apache Kafka, Docker, Kubernetes, AWS
+-
 
 <!--
 **ThaGideon/ThaGideon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
